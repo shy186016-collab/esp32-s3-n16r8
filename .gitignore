@@ -1,0 +1,35 @@
+# 生成的固件头文件（体积大，用脚本再生，不进仓库）
+UserArt.h
+AutoAnimArt.h
+AutoScenes.h
+SceneSwitches.h
+BuiltinScenes.h
+CjkFont.h
+ControlPageGzip.h
+
+# 构建产物
+*.bin
+*.elf
+*.map
+*.o
+build/
+构建产物/
+
+# 运行时产物
+_serial.log
+_acl-report/
+清单/设备实况.json
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 素材原图（体积大，按需自行添加）
+素材库/静态/*
+素材库/动态/*
+素材库/_归档/*
+!素材库/静态/.gitkeep
+!素材库/动态/.gitkeep
