@@ -1,0 +1,9 @@
+{
+  "_说明": "改 true/false 就能加回或关掉内置代码场景，不用碰 C++ 源码。改完双击 一键添加素材.bat。",
+  "clock_core": true,
+  "earth_moon": true,
+  "solar_system": false,
+  "boot_scene": "clock_core",
+  "_boot_scene说明": "编译期默认的开机场景 id；运行期可以用网页上的「开机默认画面」按钮改。",
+  "_时钟说明": "clock_core 是 S8 数据核心时钟，上电先播 1.4 秒进入视角动画，再落到这个画面。"
+}
